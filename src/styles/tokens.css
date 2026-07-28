@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --color-ink: #17211b;
+  --color-ink-soft: #445048;
+  --color-paper: #f7f5ef;
+  --color-surface: #fffdf8;
+  --color-line: #deddd5;
+  --color-accent: #e8643f;
+  --color-accent-dark: #b84325;
+  --color-sage: #ceddcd;
+  --shadow-card: 0 18px 45px rgba(23, 33, 27, 0.08);
+  --shadow-drawer: -24px 0 70px rgba(23, 33, 27, 0.18);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+  --page-width: 1240px;
+  --transition: 180ms ease;
+}
